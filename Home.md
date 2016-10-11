@@ -2,22 +2,24 @@
 
 # Week 3, Oct 8th
 
-We've added an onitemclicklistner so that we can edit the list content when we click on it. 
+We've added an onItemClickListener so that we can edit the list content when we click on it. 
 
-Here's our functionality todo list
+Here's our functionality TODO list:
 
-1. Able to scan QR code
+1. Add the QR code scanning functionality to the app so that customers can scan a QR code and it would bring them to a view where they can enter their data and be added to the waitlist. To do so, we plan on using ZXing (https://github.com/zxing/zxing) which is a library that helps with processing images, such as QR codes or bar codes. 
 
-2. Make the rows change color when they have different status
+2. Make each entry/row have a different colored background depending on the customer's waiting status. If they have checked in but haven't been given a estimated time, then it would be red. If they have been given a time but haven't been seated, then it would be orange. If they have been seated, then it would be green.
 
-3. Sort the list by checkin time
+3. Sort the list by check-in time and status (described above). Red entries would be at the top, while green entries would be at the bottom.
 
-4. Have a title page where we switch between customer view and restaurant view
+4. Have a title page where we switch between customer view and restaurant view. The customer button would open the camera so that they can scan the code. The restaurant button would lead to the waitlist. 
+
+We plan to postpone setting up the database. For our MVP, we will just have the entries be added locally. 
 
 
 # Week 2, Sept 29th
 
-This week we started to build the app. We chose the 1st app idea because for the 2nd app it's hard to associate each everyone of the dishes with a unique QR code, and there aren't many opportunities to expand on new ideas. For our app build, right now it has a listview that holds customer information (name, party size and wait time), and 3 textviews that are the titles of the list. There is an "add entry" button at the buttom of the screen that when clicked on will show a pop up window where you can enter information for a new customer and add it to the listview. Next we plan to make the list editable by tapping on list items, and set up a database that holds the entry information. 
+This week we started to build the app. We chose the 1st app idea because for the 2nd app it's hard to associate each of the dishes with a unique QR code, and there aren't many opportunities to expand on new ideas. For our app build, right now it has a listview that holds customer information (name, party size and wait time), and 3 textviews that are the titles of the list. There is an "add entry" button at the buttom of the screen that when clicked on will show a pop up window where you can enter information for a new customer and add it to the listview. Next we plan to make the list editable by tapping on list items, and set up a database that holds the entry information. 
 
 # Week 1
 
