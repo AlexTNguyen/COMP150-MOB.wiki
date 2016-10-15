@@ -1,5 +1,17 @@
 # QueueR Engineering Notebook
 
+# Week 4, Oct 15th
+
+This week, we implemented the QR scanner into the app. The app now has a title page where the user can switch between the customer view and the restaurant view using buttons. When the customer view is clicked on, it opens up the QR code scanner (implemented using the ZXing library). Once the code is scanned, a window is popped up allowing the customer to enter their details, which is then entered to the restaurant's waitlist. When the restaurant button is clicked on, it brings the user to the waitlist. 
+
+There were a couple of problems we encountered: 
+
+(1) Neither of us had Android phones, so we tried to make the emulator use the webcam on our computers. However, we ran into a dead end and wasted a lot of time. We ended up having to find a physical device to test our app.
+(2) We weren't able to maintain the data within the waitlist when switching between activities. To do so, we would have to use parceable, which seems to take a long time to implement. We decided not to use it because we will be implementing our database soon. Instead of passing on data via parceables, we can just fetch data from the database instead. 
+
+Next steps: 
+We will try to set up a database and an API to go along with it so that we can manipulate the database from the app. 
+
 # Week 3, Oct 8th
 
 We've added an onItemClickListener so that we can edit the list content when we click on it. 
