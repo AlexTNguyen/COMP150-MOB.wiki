@@ -1,5 +1,9 @@
 # QueueR Engineering Notebook
 
+# Week 5, Oct 21st
+
+This week we continue the implementation of the QR scanner and are adding colors to the customer list.
+
 # Week 4, Oct 15th
 
 This week, we implemented the QR scanner into the app. The app now has a title page where the user can switch between the customer view and the restaurant view using buttons. When the customer view is clicked on, it opens up the QR code scanner (implemented using the ZXing library). Once the code is scanned, a window is popped up allowing the customer to enter their details, which is then entered to the restaurant's waitlist. When the restaurant button is clicked on, it brings the user to the waitlist. 
