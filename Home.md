@@ -2,7 +2,11 @@
 
 # Week 5, Oct 21st
 
-This week we continue the implementation of the QR scanner and are adding colors to the customer list.
+This week we continue the implementation of the QR scanner. We are still in the progress of adding colors to the list (explained in the previous blog entry). 
+
+We still have not set up the database and are planning to have it done by next week. 
+
+We will also begin testing our application by using Lint, Fabric's crashlytics, and Veracode Analysis Center.
 
 # Week 4, Oct 15th
 
