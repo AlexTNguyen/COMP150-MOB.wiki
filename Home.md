@@ -6,7 +6,7 @@ This week, we have begun setting up the database. Instead of using PostgreSQL li
 
 We also have begun inspecting our code with Lint. As seen below, there are some errors from our code. MANY of these errors come from spelling, which will likely be ignored. We are currently in the progress of fixing these errors.
 
-<img src = "http://imgur.com/a/0i3Qr" title = "lint"/>
+<img src = "http://i.imgur.com/JTAAjoQ.png" title = "lint"></img>
 
 Next steps: We will test our app with Fabric's crashlytics and Veracode Analysis Center. We will also continue to connect our app to the database. We will also continue to work on adding colors to our app (explained in the Week 4 blog entry). 
 
