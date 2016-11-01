@@ -3,7 +3,7 @@
 # Testing Our App - 11/1/2016
 
 <b>Lint</b>
-The first tool we used to test our app was Lint, which identifies problems with the quality and structure of given code. It was incredibly easy to use in Android Studio; all we had to do was press a button. It would have been helpful to learn about this tool early on, so that the problems identified with Lint just don't pile on. The before and after lint reports can be found in our tests directory. Although we solved most of the problems, there were some that we chose to ignore: 
+The first tool we used to test our app was Lint, which identifies problems with the quality and structure of given code. It was incredibly easy to use in Android Studio; all we had to do was press a button. It would have been helpful to learn about this tool early on, so that the problems identified with Lint just don't pile on. The before and after lint reports can be found in our tests directory. Although we solved most of the problems, there were some that we chose to ignore. Normally, you would put these issues inside a lint.xml file for Lint to ignore, but we could not get it to work even though we put this file in the correct directory as stated in the Lint documents. These issues that we chose to ignore are explained below: 
 
 <i>Gradle Dynamic Version: Avoid using + in version numbers; can lead to unpredictable and unrepeatable builds (io.fabric.tools:gradle:1.+)</i>
 This was how we were instructed to use the Fabric tool, so we're choosing to ignore this. 
