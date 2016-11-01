@@ -37,6 +37,11 @@ Veracode is another testing tool that tests the security of given apps. All we h
 
 The report can be seen in our tests folder. According to the tool, we only have medium and low-leveled flaws, all of which come from tools/libraries we are using (ZXing/Fabric), so there was nothing that we had to fix. 
 
+<b>Fabric/Crashlytics</b>
+Fabric's Crashlytics function is a neat tool for us to record and track the crashes of our app. It is simple to use and easy to manage. The only thing we needed to do was installing the Fabric plugin in the Android Studio, and then it would automatically add a few lines of codes to our app that enables Crashlytics to track our crashes. It can pinpoint the exact line of code where the app crashed, which is very useful when debugging. We can then access the Crashlytics reports both in Android Studio and on the Fabric website. All team members have access to the reports. 
+
+Because our app is still in an early stage with few functionalities, we did not experience any crashes, so there isn't a crash report available. However, it will come in handy in the future app building process.
+
 # Week 6, Oct 28th
 
 This week, we have begun setting up the database. Instead of using PostgreSQL like we originally planned, we decided to use a Firebase database instead, which is SQL. We realized that a relational database isn't necessary for our app. This will save us time because we won't have to set up an API. Also, Firebase is incredibly easy to set up and connect to our app. 
