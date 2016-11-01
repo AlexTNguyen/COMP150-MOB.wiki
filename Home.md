@@ -42,6 +42,9 @@ Fabric's Crashlytics function is a neat tool for us to record and track the cras
 
 Because our app is still in an early stage with few functionalities, we did not experience any crashes, so there isn't a crash report available. However, it will come in handy in the future app building process.
 
+<b>Usability Testing</b>
+We let some of our friends check out our app and asked for their feedback. Most of them thought our app idea is solid. They did not run into any bugs or crashes when using the app. Some of them believed that our UI needs to have a better design, which we agree. We will work on changing the UI when we finish most of the coding.
+
 # Week 6, Oct 28th
 
 This week, we have begun setting up the database. Instead of using PostgreSQL like we originally planned, we decided to use a Firebase database instead, which is SQL. We realized that a relational database isn't necessary for our app. This will save us time because we won't have to set up an API. Also, Firebase is incredibly easy to set up and connect to our app. 
