@@ -1,5 +1,42 @@
 # QueueR Engineering Notebook
 
+# Testing Our App - 11/1/2016
+
+<b>Lint</b>
+The first tool we used to test our app was Lint, which identifies problems with the quality and structure of given code. It was incredibly easy to use in Android Studio; all we had to do was press a button. It would have been helpful to learn about this tool early on, so that the problems identified with Lint just don't pile on. The before and after lint reports can be found in our tests directory. Although we solved most of the problems, there were some that we chose to ignore: 
+
+<i>Gradle Dynamic Version: Avoid using + in version numbers; can lead to unpredictable and unrepeatable builds (io.fabric.tools:gradle:1.+)</i>
+This was how we were instructed to use the Fabric tool, so we're choosing to ignore this. 
+
+<i>Obsolete Gradle Dependency: Old buildToolsVersion 24.0.1; recommended version is 24.0.3 or later</i> 
+An updated version isn't necessary for our app to be running + it's annoying to update every time it updates. 
+
+<i>Overdraw: Painting regions more than once: Possible overdraw: Root element paints background @color/white with a theme that also paints a background (inferred theme is @style/AppTheme_NoActionBar)</i> 
+This problem resolves around manually making the backgrounds of our popup windows white. We were having difficulty trying to find a workaround around this. We will temporarily keep our original code for this, since Lint marks this as a performance problem and popup windows are only occasionally opened. Therefore, the performance shouldn't suffer that much.
+
+<i>Missing support for Firebase App Indexing: App is not indexable by Google Search; consider adding at least one Activity with an ACTION-VIEW intent filter. See issue explanation for more details.</i>
+We do not need our app to be app to be Google searchable. Maybe in the future. 
+
+<i>Declaration redundancy: Can be package local</i>
+Unclear on how to fix this. This problem stems from having our Java classes from being public. This does not seem to be a critical problem, so we're ignoring it for now.
+
+<i>Unused Method Parameters</i>
+This problem stems from putting View in our onclick functions, which is a requirement for Android. Therefore, we're ignoring this problem.
+
+<i>Internalization issues: File was loaded in the wrong encoding: 'UTF-8'</i>
+This problem stems from wrong encoding in log files. Therefore, we're ignoring this problem since it doesn't affect our app performance.
+
+<i>Properties Files: Unused Property</i>
+This problem stems from a file containing our API key that Fabric requires us to have for Crashlytics. Because it is not something we coded ourselves, we're ignoring this problem.
+
+<i>Spelling</i>
+We're getting spelling errors from log files and files that we did not write. Therefore, we're ignoring this problem.
+
+<b>Veracode</b>
+Veracode is another testing tool that tests the security of given apps. All we had to do was provide our APK and it gave us a thorough report of flaws and vulnerabilities within our code. However, it took some time to get this report (approximately an hour). It's not the best tool if you're looking for results instantaneously. However, given the amount of detail that the report provides, an hour of wait time is reasonable. 
+
+The report can be seen in our tests folder. According to the tool, we only have medium and low-leveled flaws, all of which come from tools/libraries we are using (ZXing/Fabric), so there was nothing that we had to fix. 
+
 # Week 6, Oct 28th
 
 This week, we have begun setting up the database. Instead of using PostgreSQL like we originally planned, we decided to use a Firebase database instead, which is SQL. We realized that a relational database isn't necessary for our app. This will save us time because we won't have to set up an API. Also, Firebase is incredibly easy to set up and connect to our app. 
