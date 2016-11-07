@@ -4,7 +4,7 @@
 
 This week Tommy had an event at Harvard so the progress was haulted. We ran into a problem where the same code would crash Tommy's android emulator but works perfectly on Alex's. We haven't been able to figure out the problem because the testing methods we metioned earlier in the log don't register this as a crash since it crashes the emulator itself instead of the app.
 
-update: Tommy's crash was fixed after using a 64 bits emulator instead of 32 bits. 
+update: Tommy's crash was fixed after rebooting the laptop and using a 64 bits emulator instead of 32 bits. 
 
 # Testing Our App - 11/1/2016
 
