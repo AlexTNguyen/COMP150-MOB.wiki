@@ -2,7 +2,7 @@
 
 # Week 7, Nov, 6th
 
-This week Tommy had an event at Harvard so the progress was haulted. We ran into a problem where the same code would crash Tommy's android emulator but works perfectly on Alex's. We haven't been able to figure out the problem because the testing methods we metioned earlier in the log don't register this as a crash because it crashes the emulator itself instead of the app.
+This week Tommy had an event at Harvard so the progress was haulted. We ran into a problem where the same code would crash Tommy's android emulator but works perfectly on Alex's. We haven't been able to figure out the problem because the testing methods we metioned earlier in the log don't register this as a crash since it crashes the emulator itself instead of the app.
 
 # Testing Our App - 11/1/2016
 
