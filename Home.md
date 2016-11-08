@@ -6,6 +6,16 @@ This week Tommy had an event at Harvard so the progress was haulted. We ran into
 
 update: Tommy's crash was fixed after rebooting the laptop and using a 64 bits emulator instead of 32 bits. 
 
+Features to be added: 
+- Get scanner to recognize code
+- Setup datebase
+- Add statuses to the entry list. Statuses: "not given an estimated time", "given an estimated time", "seated" and organize list by status + time
+- Insert "checkin time"
+- Remove "wait time" from sign-in popup
+- Create a signup for restaurants and generate a unique QR code for each of them
+- Associate each QR code with a different sign in popup for each restaurant
+- Create a waiting screen for the user after they signed in. Should display restaurant name and estimated wait time  after the restaurant responds.
+
 # Testing Our App - 11/1/2016
 
 <b>Lint</b>
