@@ -1,5 +1,9 @@
 # QueueR Engineering Notebook
 
+# Week 8, Nov, 13th
+
+We finished the app's basic features and put it on the google play store this week. The app now allows restaurant to register via email/password and creates a queue list in our database for each restaurant. The app automatically generates a QR code for each restaurant that they can save in their phone's gallery. Customers can add themselves to a restaurant's queue list by scanning the restaurant's unique QR code. Restaurants can manage the list after signing into the app. 
+
 # Week 7, Nov, 6th
 
 This week Tommy had an event at Harvard so the progress was haulted. We ran into a problem where the same code would crash Tommy's android emulator but works perfectly on Alex's. We haven't been able to figure out the problem because the testing methods we metioned earlier in the log don't register this as a crash since it crashes the emulator itself instead of the app.
