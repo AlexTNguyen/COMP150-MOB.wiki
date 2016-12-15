@@ -1,5 +1,3 @@
-# QueueR Engineering Notebook
-
 # Alex Nguyen's Reflection Piece, Dec 14th 
 
 Overall, I was very satisfied with this semester. I came into this class not knowing anything about mobile development. However, it was a field I was very interested in because it is still a new field that is evolving and because mobile apps are something I use and rely on every day. I was not aware about all the pros and cons about the industry, and felt like I learned so many things throughout this semester.
