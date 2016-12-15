@@ -1,41 +1,59 @@
 # QueueR Engineering Notebook
 
+# Tommy Tianyu Zhu's Reflection Piece, Dec, 14th
+
++ What I learned technically
+Technically I learned a lot during this course. The most important thing was proficiency in Java, which I had no prior experience of until this course. Secondly, I was familiarized with the Android platform's structure and basic techniques. And last, I learned a couple very useful APIs such as Zebra Crossing which allows you to scan QR codes and firebase which handles synchronous data storage and user authentication. 
+
++ What I learned professionally
+I learned how important and useful git can be. I once messed up my code entirely and forgot what I did, but I quickly compared the versions and rolled back to the working code. It also enabled me to work my partner remotely. Alex and I have pretty different schedules and we don't meet up that often, but with git we can work individually and merge our works easily without losing track.
+
++ What I wish Ming could have done differently
+I wish Ming could have added some simple labs at the beginning of the semester to help us better understand the Android platform and its development tools. I really appreciate the freedom and collaboration opportunity Ming granted us in this course, but a little hands-on knowledge and experiences before getting started would be really helpful. 
+
++ If I were to do this all over again, what I would do differently
+I would start to work on each Leg much earlier than I did. One thing I learned is that things usually take a lot longer than I expected. I would also give more thoughts on the structure of the app before working on it. At first, I just assumed we would need a customer view that tells the customer their current position on the queue, very simple. However, it turned out to be much more complicated than I thought and took much longer to complete. 
+
++ If I could make one change to this Mobile Development course, what it would be
+As an iPhone user, I wish the course could have been in iOS. I know the cost is greater for iOS development but I think Tufts has enough funding to support this one course maybe. Also I think most Tufts students have an iPhone, it would be nice to build an app that our friends can use on their devices. 
+
 # Final Week, Dec, 14th
 
-This week we updated our app with new features, bug fixes and better UI. The details are bellow:
+This week we updated our app with new features, bug fixes, and better UI. The details are bellow:
 
-+ Added a customer view! Once scanned in, the customer can now see the name of the restaurant and their position in the queue
-+ The customer will now get push notifications when they are next in the queue or removed from the queue!
++ Added a customer view. Once scanned in, the customer can now see the name of the restaurant and their position in the queue. They can't scan a new QR code until they log off from the current restaurant, which will then remove them from the queue
++ The customer will now get push notifications when they are next in the queue or removed from the queue
 + Improved UI design, changed accent colors to white
 + Changed buttons in restaurant view to a navigation bar
 + Removed unintentional toasts
 + Removed ability to delete restaurant account
-+ Enabled restaurants to delete entries in the queue
++ Restaurants can now delete entries in the queue
++ Fixed a bug where the app crashes when the restaurant tries to edit an entry added through QR code scan
 
 # Week 8, Nov, 13th
 
-We finished the app's basic features and put it on the google play store this week. The app now allows restaurant to register via email/password and creates a queue list in our database for each restaurant. The app automatically generates a QR code for each restaurant that they can save in their phone's gallery. Customers can add themselves to a restaurant's queue list by scanning the restaurant's unique QR code. Restaurants can manage the list after signing into the app. 
+We finished the app's basic features and put it on the google play store this week. The app now allows the restaurant to register via email/password and creates a queue list in our database for each restaurant. The app automatically generates a QR code for each restaurant that they can save in their phone's gallery. Customers can add themselves to a restaurant's queue list by scanning the restaurant's unique QR code. Restaurants can manage the list after signing into the app. 
 
 # Week 7, Nov, 6th
 
-This week Tommy had an event at Harvard so the progress was haulted. We ran into a problem where the same code would crash Tommy's android emulator but works perfectly on Alex's. We haven't been able to figure out the problem because the testing methods we metioned earlier in the log don't register this as a crash since it crashes the emulator itself instead of the app.
+This week Tommy had an event at Harvard so the progress was halted. We ran into a problem where the same code would crash Tommy's android emulator but works perfectly on Alex's. We haven't been able to figure out the problem because the testing methods we mentioned earlier in the log don't register this as a crash since it crashes the emulator itself instead of the app.
 
 update: Tommy's crash was fixed after rebooting the laptop and using a 64 bits emulator instead of 32 bits. 
 
 Features to be added: 
 - Get scanner to recognize code
-- Setup datebase
+- Setup database
 - Add statuses to the entry list. Statuses: "not given an estimated time", "given an estimated time", "seated" and organize list by status + time
-- Insert "checkin time"
+- Insert "check-in time"
 - Remove "wait time" from sign-in popup
 - Create a signup for restaurants and generate a unique QR code for each of them
 - Associate each QR code with a different sign in popup for each restaurant
-- Create a waiting screen for the user after they signed in. Should display restaurant name and estimated wait time  after the restaurant responds.
+- Create a waiting screen for the user after they signed in. Should display restaurant name and estimated wait time after the restaurant response.
 
 # Testing Our App - 11/1/2016
 
 <b>Lint</b>
-The first tool we used to test our app was Lint, which identifies problems with the quality and structure of given code. It was incredibly easy to use in Android Studio; all we had to do was press a button. It would have been helpful to learn about this tool early on, so that the problems identified with Lint just don't pile on. The before and after lint reports can be found in our tests directory. Although we solved most of the problems, there were some that we chose to ignore. Normally, you would put these issues inside a lint.xml file for Lint to ignore, but we could not get it to work even though we put this file in the correct directory as stated in the Lint documents. These issues that we chose to ignore are explained below: 
+The first tool we used to test our app was Lint, which identifies problems with the quality and structure of given code. It was incredibly easy to use in Android Studio; all we had to do was press a button. It would have been helpful to learn about this tool early on so that the problems identified with Lint just don't pile on. The before and after lint reports can be found in our tests directory. Although we solved most of the problems, there were some that we chose to ignore. Normally, you would put these issues inside a lint.xml file for Lint to ignore, but we could not get it to work even though we put this file in the correct directory as stated in the Lint documents. These issues that we chose to ignore are explained below: 
 
 <i>Gradle Dynamic Version: Avoid using + in version numbers; can lead to unpredictable and unrepeatable builds (io.fabric.tools:gradle:1.+)</i>
 This was how we were instructed to use the Fabric tool, so we're choosing to ignore this. 
@@ -44,10 +62,10 @@ This was how we were instructed to use the Fabric tool, so we're choosing to ign
 An updated version isn't necessary for our app to be running + it's annoying to update every time it updates. 
 
 <i>Overdraw: Painting regions more than once: Possible overdraw: Root element paints background @color/white with a theme that also paints a background (inferred theme is @style/AppTheme_NoActionBar)</i> 
-This problem resolves around manually making the backgrounds of our popup windows white. We were having difficulty trying to find a workaround around this. We will temporarily keep our original code for this, since Lint marks this as a performance problem and popup windows are only occasionally opened. Therefore, the performance shouldn't suffer that much.
+This problem resolves around manually making the backgrounds of our popup windows white. We were having difficulty trying to find a workaround around this. We will temporarily keep our original code for this since Lint marks this as a performance problem and popup windows are only occasionally opened. Therefore, the performance shouldn't suffer that much.
 
 <i>Missing support for Firebase App Indexing: App is not indexable by Google Search; consider adding at least one Activity with an ACTION-VIEW intent filter. See issue explanation for more details.</i>
-We do not need our app to be app to be Google searchable. Maybe in the future. 
+We do not need our app to be app to be Google-searchable. Maybe in the future. 
 
 <i>Declaration redundancy: Can be package local</i>
 Unclear on how to fix this. This problem stems from having our Java classes from being public. This does not seem to be a critical problem, so we're ignoring it for now.
