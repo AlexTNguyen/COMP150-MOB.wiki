@@ -2,7 +2,7 @@
 
 # Alex Nguyen's Reflection Piece, Dec, 14th 
 
-Overall, I was very satisfied with this semester. I came into this class not knowing anything about mobile development. However, it was a field I was very interested in because it is still a new field that is evolving and because mobile apps are something I use and rely on every day. I was not aware about all the pros and cons about the industry, and felt like I learned so many things through this semester.
+Overall, I was very satisfied with this semester. I came into this class not knowing anything about mobile development. However, it was a field I was very interested in because it is still a new field that is evolving and because mobile apps are something I use and rely on every day. I was not aware about all the pros and cons about the industry, and felt like I learned so many things throughout this semester.
 
 Technically, I learned various things. One thing that I improved on is Java, which I found very helpful. Prior to this, I was most proficient in C++ because it is the first object-oriented language that is taught in our introductory courses at Tufts. However, after the intro courses, it isn't really used again in other courses. As time went on, I forgot many things about C++, such as the syntax and its memory management, which was very harmful since I am now a senior looking for jobs after graduation. Not being proficient in an object-oriented language is very detrimental, since many technical questions asked in interviews revolve about object-oriented design. Therefore, getting more experience with using Java in this course was very useful, especially since you don't have to deal with memory management and pointers. The next thing I learned was basic Android development, which I found to be more enjoyable in web development. I really enjoyed how you could just drag widgets to a screen and alter the layout code to design the view. Whereas in web development, you have to continuously mess around with the HTML and CSS to get what you want. I also find using an object-oriented language to deal with an app's logic was more fun than having to use JavaScript. Finally, the last thing I learned was finding the correct APIs and libraries to achieve what I want. Firebase and ZXing turned out to be very easy to use, and are technologies I would strongly consider reusing in the future. 
 
@@ -40,14 +40,7 @@ As an iPhone user, I wish the course could have been in iOS. I know the cost is 
 
 # Final Week, Dec, 14th
 
-We spent the last few weeks slowly working on the app to publish an [updated version](https://play.google.com/store/apps/details?id=com.alextommy.queuer) to the store. We used feedback we've received from others to improve the app. Here's a list of a few things that we were told: 
-
-**Feedback**
-+ The UI, logos, and icon were very aesthetically pleasing!
-+ Some people were confused on what the purpose of the app was. 
-+ Few bugs were found, such as toasts with code being shown to the user and when signing up, the restaurant text field was in a password view. 
-+ People were not receiving confirmation emails after signing up.
-+ Have an alternative way to get put into the queue besides scanning the QR code, like entering a character string.
+We spent the last few weeks slowly working on the app to publish an [updated version](https://play.google.com/store/apps/details?id=com.alextommy.queuer) to the store. We used feedback that we've previously received from others to improve the app. 
 
 We took some of this feedback into consideration when refining and implementing new features into our app. Here are the features we've implemented and the challenges we've faced: 
 
@@ -72,6 +65,20 @@ We removed the unintentional toasts that were shown when a user tried to make an
 + Geolocation. Previously, we wanted to add geolocation so that people couldn't mess with the restaurant and make fake entries into the queue, or they can't just suddenly change their mind and leave the restaurant without notifying the host. The user would have to be within a certain radius in order to add themselves and remain on the wait list. However, we knew that this was a lot of work and did not make this feature a priority. If we have more time in the future, it is something we plan on adding.
 
 Overall, regardless of the features we were unable to add, we are very proud of the outcome of our app.
+
+# Week 8, Nov, 20th
+
+This week, we did not make any updates to our app. However, we started marketing our app and we received feedback on how our app can be approved: 
+
+**Marketing**
+We've simply been sharing the link to our app through social media and word of mouth. However, if we were capable, we would definitely try out larger methods of advertising our app. We feel like advertisement is essential for the success for our app since the audience for our app is very small. This app would only be used by restaurants who have queues that are hard to manage and handle. Therefore, if we can get those restaurants to use this app, they can spread the word to their customers. 
+
+**Feedback**
++ The UI, logos, and icon were very aesthetically pleasing!
++ Some people were confused on what the purpose of the app was. 
++ Few bugs were found, such as toasts with code being shown to the user and when signing up, the restaurant text field was in a password view. 
++ People were not receiving confirmation emails after signing up.
++ Have an alternative way to get put into the queue besides scanning the QR code, like entering a character string.
 
 # Week 8, Nov, 13th
 
