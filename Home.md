@@ -1,5 +1,17 @@
 # QueueR Engineering Notebook
 
+# Final Week, Dec, 14th
+
+This week we updated our app with new features, bug fixes and better UI. The details are bellow:
+
++ Added a customer view! Once scanned in, the customer can now see the name of the restaurant and their position in the queue
++ The customer will now get push notifications when they are next in the queue or removed from the queue!
++ Improved UI design, changed accent colors to white
++ Changed buttons in restaurant view to a navigation bar
++ Removed unintentional toasts
++ Removed ability to delete restaurant account
++ Enabled restaurants to delete entries in the queue
+
 # Week 8, Nov, 13th
 
 We finished the app's basic features and put it on the google play store this week. The app now allows restaurant to register via email/password and creates a queue list in our database for each restaurant. The app automatically generates a QR code for each restaurant that they can save in their phone's gallery. Customers can add themselves to a restaurant's queue list by scanning the restaurant's unique QR code. Restaurants can manage the list after signing into the app. 
