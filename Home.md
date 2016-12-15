@@ -1,5 +1,21 @@
 # QueueR Engineering Notebook
 
+# Alex Nguyen's Reflection Piece, Dec, 14th 
+
+Overall, I was very satisfied with this semester. I came into this class not knowing anything about mobile development. However, it was a field I was very interested in because it is still a new field that is evolving and because mobile apps are something I use and rely on every day. I was not aware about all the pros and cons about the industry, and felt like I learned so many things through this semester.
+
+Technically, I learned various things. One thing that I improved on is Java, which I found very helpful. Prior to this, I was most proficient in C++ because it is the first object-oriented language that is taught in our introductory courses at Tufts. However, after the intro courses, it isn't really used again in other courses. As time went on, I forgot many things about C++, such as the syntax and its memory management, which was very harmful since I am now a senior looking for jobs after graduation. Not being proficient in an object-oriented language is very detrimental, since many technical questions asked in interviews revolve about object-oriented design. Therefore, getting more experience with using Java in this course was very useful, especially since you don't have to deal with memory management and pointers. The next thing I learned was basic Android development, which I found to be more enjoyable in web development. I really enjoyed how you could just drag widgets to a screen and alter the layout code to design the view. Whereas in web development, you have to continuously mess around with the HTML and CSS to get what you want. I also find using an object-oriented language to deal with an app's logic was more fun than having to use JavaScript. Finally, the last thing I learned was finding the correct APIs and libraries to achieve what I want. Firebase and ZXing turned out to be very easy to use, and are technologies I would strongly consider reusing in the future. 
+
+Professionally, I also learned many things. The lightning talks from mobile developers from real companies were very informative and helpful. Most of the time in our courses, we usually only learn about what and how to code. We usually don't learn about how products get put into production, how companies deal with having to update their apps, how vital good feedback and ratings are in the success of an application, how teams in companies cooperate in order to achieve their goals. These are the few things I learned from just the lightning talks, and I felt like through them, I have a better understanding of how the tech industry works. 
+
+Overall, I thought our instructor, Ming Chow, was very successful in his organization of the class. There were a few things I wish he could have done differently, however. One thing I would've liked to see are legs throughout the semester. Although he did have lectures about the different features of the Android system, it would have been nice to have the opportunity to implement those features. Because all our apps were different, we all did not necessarily have to use the same features. It would have been nice to have a few simple assignments to get us to become familiar with them and see if we want to use them in our apps. I also wished that we had the lightning talks earlier in the year. They were pretty informative and I learned things that I wish I knew earlier in the semester when we were designing our apps. 
+
+If I had the opportunity to retake this class, I would probably try to schedule my time better. Because I was unfamiliar with mobile development, I underestimated how much time I needed to learn the new technology and apply it to our app. Similarly, I would also try to distribute my "work time" evenly between deadlines. I definitely did not do that well. Although we made some progress throughout the weeks, we should have done more work during those times. As a result, the amount of work piled on towards the deadlines.
+
+Finally, if I could change only one thing about this mobile development course, I would definitely implement legs throughout the semester. As stated before, the Android system is very broad. I felt like there were many aspects about Android development that I did not use or even knew existed. Having small assignments through the semester to become exposed with these features would have been very useful and educational even if I don't end up using these features in my app. 
+
+Overall, I am very proud with what I accomplished this semester and with my first mobile app that I put into production!
+
 # Tommy Tianyu Zhu's Reflection Piece, Dec, 14th
 
 + What I learned technically
@@ -24,20 +40,54 @@ As an iPhone user, I wish the course could have been in iOS. I know the cost is 
 
 # Final Week, Dec, 14th
 
-This week we updated our app with new features, bug fixes, and better UI. The details are bellow:
+We spent the last few weeks slowly working on the app to publish an [updated version](https://play.google.com/store/apps/details?id=com.alextommy.queuer) to the store. We used feedback we've received from others to improve the app. Here's a list of a few things that we were told: 
 
-+ Added a customer view. Once scanned in, the customer can now see the name of the restaurant and their position in the queue. They can't scan a new QR code until they log off from the current restaurant, which will then remove them from the queue
-+ The customer will now get push notifications when they are next in the queue or removed from the queue
-+ Improved UI design, changed accent colors to white
-+ Changed buttons in restaurant view to a navigation bar
-+ Removed unintentional toasts
-+ Removed ability to delete restaurant account
-+ Restaurants can now delete entries in the queue
-+ Fixed a bug where the app crashes when the restaurant tries to edit an entry added through QR code scan
+**Feedback**
++ The UI, logos, and icon were very aesthetically pleasing!
++ Some people were confused on what the purpose of the app was. 
++ Few bugs were found, such as toasts with code being shown to the user and when signing up, the restaurant text field was in a password view. 
++ People were not receiving confirmation emails after signing up.
++ Have an alternative way to get put into the queue besides scanning the QR code, like entering a character string.
+
+We took some of this feedback into consideration when refining and implementing new features into our app. Here are the features we've implemented and the challenges we've faced: 
+
+**Customer View**
+Once scanned in, the customer can now see the name of the restaurant and their position in the queue. They can't scan a new QR code until they cancel their current request, which will then remove them from the queue. Instead of their position, we wanted an estimated time to be displayed. Therefore, the restaurant host would be able to input their estimate for the customer into the app and it would be displayed in this view. However, due to time constraints, weren['t able to implement this feature. Although showing the customer's position is a great alternative, it has its flaws. For example, just because a customer is the first to sign up, it doesn't necessarily mean that they will be seated next. A party of 2 is easier to seat than a party of 20 who is ahead of them. Overall, implementing this view was simple. We just needed to compare the user's check-in time with others who are still waiting in order to calculate the position.
+
+**Push Notifications**
+The user will now be sent a notification when they are the next to be seated, regardless of whether they are in the app or not. We felt that this was a feature that was necessary, since users are probably not going to keep our app open just to see changes in their position. Like the other features, Firebase made implementing this very simple with their integrated push notification system. 
+
+**User Experience Changes**
+We removed ability to delete restaurant account; we thought that this was unnecessary. Restaurants can also now delete entries in the queue.
+
+**UI Improvements**
+Although we received many compliments about our UI, we still thought it needed improvements. Once change we made was that we changed the accent color from yellow to white. Also, in the restaurant view, we changed the buttons into a navigation bar. This makes the view look much more cleaner and allows more of the queue to be shown at once. We also fixed the bug in the restaurant creation screen where the restaurant input was being shown as a password. 
+
+**Bug Fixes**
+We removed the unintentional toasts that were shown when a user tried to make an account. We also fixed a bug where the app crashed when the restaurant tries to edit an entry added through QR code scan.
+
+**Features We Still Want to Implement**
++ Due to time constraints, we did not fix the bug where a confirmation email was not being sent when the user made an account. However, we thought that this wasn't exactly necessary, so we removed the notification that an email was being sent.
++ As stated before, we weren't able to implement the estimated seating time for the customer view. However, we feel like this feature is necessary and plan on implementing it in the future.
++ Geolocation. Previously, we wanted to add geolocation so that people couldn't mess with the restaurant and make fake entries into the queue, or they can't just suddenly change their mind and leave the restaurant without notifying the host. The user would have to be within a certain radius in order to add themselves and remain on the wait list. However, we knew that this was a lot of work and did not make this feature a priority. If we have more time in the future, it is something we plan on adding.
+
+Overall, regardless of the features we were unable to add, we are very proud of the outcome of our app.
 
 # Week 8, Nov, 13th
 
-We finished the app's basic features and put it on the google play store this week. The app now allows the restaurant to register via email/password and creates a queue list in our database for each restaurant. The app automatically generates a QR code for each restaurant that they can save in their phone's gallery. Customers can add themselves to a restaurant's queue list by scanning the restaurant's unique QR code. Restaurants can manage the list after signing into the app. 
+This week, we finally wrapped up the all the necessities for our app and published it to the [Google Play store](https://play.google.com/store/apps/details?id=com.alextommy.queuer)! Here are the features that we've implemented and the challenges that we faced:
+
+**Restaurant Authentication**
+Restaurant owners now have to sign up for an account to be able to see their own personal queues and get their unique QR code. This was implemented via Firebase. It was very easy to implement and well documented. Creating users was just a matter of retrieving the values that was inputted and putting it into a function that gets sent to our Firebase developer consoles. Firebase also provides easy account management with simple functions for things like email and password changes. The most surprising part was that it even emails the users for us! Would definitely consider using Firebase again in the future for user authentication. 
+
+**Restaurant Database**
+After a few weeks, we have finally implemented the Firebase database to store the restauraunt's queue and its entries. In our database, for each restaurant, we store the name of the restaurant and a list of entries, which are just the Customer objects that we've written in our code. Like authentication, the Firebase was also very easy to implement. However, the documentation was a bit confusing. In the code, you have a reference a certain section of the database and a listener that is attached to it that returns the data whenever the database is altered. Therefore, in the beginning, we were very confused because we wanted to get the data whenever the activity was begun. However, when you first open up an activity, the data isn't be altered so we thought we couldn't access it. We tried to find workarounds to this. For example, Firebase has a function where you can access the database once without having to change the database. We soon realized that the listener also gets triggered when an activity is started even though no changes were made. Besides that, manipulating that database was very easy. Firebase provides simple functions to allow us to do so. In future projects, we would also consider using Firebase database again due to its ease. However, it really depends on the type of project, because in comparison to SQL databases, Firebase lacks the functionality of querying and searching the database. For example, it would have been nice to query the database and get the data back sorted already, but we had to sort it ourselves. 
+
+**QR Codes and Scanning**
+As stated before, we used the ZXing library in order to implement all the features related to the QR codes. We already had the scanning implemented, but before, we did not have authentication set up. Therefore, all scans, regardless of the code, were added to an arbitrary restaurant list. Now that we have authentication, we were able to generate unique QR codes for each restaurant user. When restaurant owners sign up, they get added to the database with a unique key. That key is then used by the ZXing library to generate the restaurant's QR code. Therefore, when users scan a restaurant's QR code, their client will retrieve that restaurant's database key and use that key to add the user to the waitlist. We did not have much trouble using the ZXing library. 
+
+**Things We Want to Implement in the Future**
+Due to time constraints, we did not have time to implement everything that we wanted in our first production release. One of these features is a **customer view**. Currently, when a user scans themselves into the queue, they simply get sent back to the title screen with a toast notifying them that they were added. In the future, we want to have a customer view after scanning where the user can see the restaurant name and an estimated time to get seated that is provided by the restaurant owners. This way, they have something to refer to while they are waiting. We also want to implement **push notifications**. When the table is ready for the user, they will receive a notification on their phones, regardless if they are in the app or not. Finally, the last thing we would want to possibly implement is **geolocation**. We realized that some users may mess with the restaurant and save their QR code to enter themselves into the list even though they're not actually looking to eat. One way we thought to prevent this is to add geolocation, so that the customer cannot add themselves to the list and remain in it unless they are within a certain radius to the restaurant. However, this is a lot of work. We'd have to implement the Google Maps API and modify the database to hold restaurant locations. This is something we would only implement if we happen to have enough time. However, considering our schedules, it is not one of our priority features to add.
 
 # Week 7, Nov, 6th
 
@@ -102,7 +152,7 @@ We let some of our friends check out our app and asked for their feedback. Most 
 
 # Week 6, Oct 28th
 
-This week, we have begun setting up the database. Instead of using PostgreSQL like we originally planned, we decided to use a Firebase database instead, which is SQL. We realized that a relational database isn't necessary for our app. This will save us time because we won't have to set up an API. Also, Firebase is incredibly easy to set up and connect to our app. 
+This week, we have begun setting up the database. Instead of using PostgreSQL like we originally planned, we decided to use a Firebase database instead, which is NoSQL. We realized that a relational database isn't necessary for our app. This will save us time because we won't have to set up an API. Also, Firebase is incredibly easy to set up and connect to our app. 
 
 We also have begun inspecting our code with Lint. As seen below, there are some errors from our code. MANY of these errors come from spelling, which will likely be ignored. We are currently in the progress of fixing these errors.
 
