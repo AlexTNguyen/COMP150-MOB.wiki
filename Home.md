@@ -2,19 +2,19 @@
 
 # Tommy Tianyu Zhu's Reflection Piece, Dec, 14th
 
-+ What I learned technically
++ What I learned technically</br>
 Technically I learned a lot during this course. The most important thing was proficiency in Java, which I had no prior experience of until this course. Secondly, I was familiarized with the Android platform's structure and basic techniques. And last, I learned a couple very useful APIs such as Zebra Crossing which allows you to scan QR codes and firebase which handles synchronous data storage and user authentication. 
 
-+ What I learned professionally
++ What I learned professionally</br>
 I learned how important and useful git can be. I once messed up my code entirely and forgot what I did, but I quickly compared the versions and rolled back to the working code. It also enabled me to work my partner remotely. Alex and I have pretty different schedules and we don't meet up that often, but with git we can work individually and merge our works easily without losing track.
 
-+ What I wish Ming could have done differently
++ What I wish Ming could have done differently</br>
 I wish Ming could have added some simple labs at the beginning of the semester to help us better understand the Android platform and its development tools. I really appreciate the freedom and collaboration opportunity Ming granted us in this course, but a little hands-on knowledge and experiences before getting started would be really helpful. 
 
-+ If I were to do this all over again, what I would do differently
++ If I were to do this all over again, what I would do differently</br>
 I would start to work on each Leg much earlier than I did. One thing I learned is that things usually take a lot longer than I expected. I would also give more thoughts on the structure of the app before working on it. At first, I just assumed we would need a customer view that tells the customer their current position on the queue, very simple. However, it turned out to be much more complicated than I thought and took much longer to complete. 
 
-+ If I could make one change to this Mobile Development course, what it would be
++ If I could make one change to this Mobile Development course, what it would be</br>
 As an iPhone user, I wish the course could have been in iOS. I know the cost is greater for iOS development but I think Tufts has enough funding to support this one course maybe. Also I think most Tufts students have an iPhone, it would be nice to build an app that our friends can use on their devices. 
 
 # Final Week, Dec, 14th
