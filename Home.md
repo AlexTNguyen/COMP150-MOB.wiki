@@ -1,6 +1,6 @@
 # QueueR Engineering Notebook
 
-# Alex Nguyen's Reflection Piece, Dec, 14th 
+# Alex Nguyen's Reflection Piece, Dec 14th 
 
 Overall, I was very satisfied with this semester. I came into this class not knowing anything about mobile development. However, it was a field I was very interested in because it is still a new field that is evolving and because mobile apps are something I use and rely on every day. I was not aware about all the pros and cons about the industry, and felt like I learned so many things throughout this semester.
 
@@ -38,7 +38,7 @@ I would start to work on each Leg much earlier than I did. One thing I learned i
 
 As an iPhone user, I wish the course could have been in iOS. I know the cost is greater for iOS development but I think Tufts has enough funding to support this one course maybe. Also I think most Tufts students have an iPhone, it would be nice to build an app that our friends can use on their devices. 
 
-# Final Week, Dec, 14th
+# Final:  Week of Dec 14th
 
 We spent the last few weeks slowly working on the app to publish an [updated version](https://play.google.com/store/apps/details?id=com.alextommy.queuer) to the store. We used feedback that we've previously received from others to improve the app. 
 
@@ -66,7 +66,7 @@ We removed the unintentional toasts that were shown when a user tried to make an
 
 Overall, regardless of the features we were unable to add, we are very proud of the outcome of our app.
 
-# Week 8, Nov, 20th
+# Week of Nov 20th
 
 This week, we did not make any updates to our app. However, we started marketing our app and we received feedback on how our app can be approved: 
 
@@ -80,7 +80,7 @@ We've simply been sharing the link to our app through social media and word of m
 + People were not receiving confirmation emails after signing up.
 + Have an alternative way to get put into the queue besides scanning the QR code, like entering a character string.
 
-# Week 8, Nov, 13th
+# Week of Nov 13th
 
 This week, we finally wrapped up the all the necessities for our app and published it to the [Google Play store](https://play.google.com/store/apps/details?id=com.alextommy.queuer)! Here are the features that we've implemented and the challenges that we faced:
 
@@ -96,7 +96,7 @@ As stated before, we used the ZXing library in order to implement all the featur
 **Things We Want to Implement in the Future**
 Due to time constraints, we did not have time to implement everything that we wanted in our first production release. One of these features is a **customer view**. Currently, when a user scans themselves into the queue, they simply get sent back to the title screen with a toast notifying them that they were added. In the future, we want to have a customer view after scanning where the user can see the restaurant name and an estimated time to get seated that is provided by the restaurant owners. This way, they have something to refer to while they are waiting. We also want to implement **push notifications**. When the table is ready for the user, they will receive a notification on their phones, regardless if they are in the app or not. Finally, the last thing we would want to possibly implement is **geolocation**. We realized that some users may mess with the restaurant and save their QR code to enter themselves into the list even though they're not actually looking to eat. One way we thought to prevent this is to add geolocation, so that the customer cannot add themselves to the list and remain in it unless they are within a certain radius to the restaurant. However, this is a lot of work. We'd have to implement the Google Maps API and modify the database to hold restaurant locations. This is something we would only implement if we happen to have enough time. However, considering our schedules, it is not one of our priority features to add.
 
-# Week 7, Nov, 6th
+# Week of Nov 6th
 
 This week Tommy had an event at Harvard so the progress was halted. We ran into a problem where the same code would crash Tommy's android emulator but works perfectly on Alex's. We haven't been able to figure out the problem because the testing methods we mentioned earlier in the log don't register this as a crash since it crashes the emulator itself instead of the app.
 
@@ -112,7 +112,7 @@ Features to be added:
 - Associate each QR code with a different sign in popup for each restaurant
 - Create a waiting screen for the user after they signed in. Should display restaurant name and estimated wait time after the restaurant response.
 
-# Testing Our App - 11/1/2016
+# Testing Our App, Week of Nov 1
 
 <b>Lint</b>
 The first tool we used to test our app was Lint, which identifies problems with the quality and structure of given code. It was incredibly easy to use in Android Studio; all we had to do was press a button. It would have been helpful to learn about this tool early on so that the problems identified with Lint just don't pile on. The before and after lint reports can be found in our tests directory. Although we solved most of the problems, there were some that we chose to ignore. Normally, you would put these issues inside a lint.xml file for Lint to ignore, but we could not get it to work even though we put this file in the correct directory as stated in the Lint documents. These issues that we chose to ignore are explained below: 
@@ -157,7 +157,7 @@ Because our app is still in an early stage with few functionalities, we did not 
 <b>Usability Testing</b>
 We let some of our friends check out our app and asked for their feedback. Most of them thought our app idea is solid. They did not run into any bugs or crashes when using the app. Some of them believed that our UI needs to have a better design, which we agree. We will work on changing the UI when we finish most of the coding.
 
-# Week 6, Oct 28th
+# Week of Oct 28th
 
 This week, we have begun setting up the database. Instead of using PostgreSQL like we originally planned, we decided to use a Firebase database instead, which is NoSQL. We realized that a relational database isn't necessary for our app. This will save us time because we won't have to set up an API. Also, Firebase is incredibly easy to set up and connect to our app. 
 
@@ -167,7 +167,7 @@ We also have begun inspecting our code with Lint. As seen below, there are some 
 
 Next steps: We will test our app with Fabric's crashlytics and Veracode Analysis Center. We will also continue to connect our app to the database. We will also continue to work on adding colors to our app (explained in the Week 4 blog entry). 
 
-# Week 5, Oct 21st
+# Week of Oct 21st
 
 This week we continue the implementation of the QR scanner. We are still in the progress of adding colors to the list (explained in the previous blog entry). 
 
@@ -175,7 +175,7 @@ We still have not set up the database and are planning to have it done by next w
 
 We will also begin testing our application by using Lint, Fabric's crashlytics, and Veracode Analysis Center.
 
-# Week 4, Oct 15th
+# Week of Oct 15th
 
 This week, we implemented the QR scanner into the app. The app now has a title page where the user can switch between the customer view and the restaurant view using buttons. When the customer view is clicked on, it opens up the QR code scanner (implemented using the ZXing library). Once the code is scanned, a window is popped up allowing the customer to enter their details, which is then entered to the restaurant's waitlist. When the restaurant button is clicked on, it brings the user to the waitlist. 
 
@@ -187,7 +187,7 @@ There were a couple of problems we encountered:
 Next steps: 
 We will try to set up a database and an API to go along with it so that we can manipulate the database from the app. 
 
-# Week 3, Oct 8th
+# Week 3 of Oct 8th
 
 We've added an onItemClickListener so that we can edit the list content when we click on it. 
 
@@ -204,7 +204,7 @@ Here's our functionality TODO list:
 We plan to postpone setting up the database. For our MVP, we will just have the entries be added locally. 
 
 
-# Week 2, Sept 29th
+# Week of Sept 29th
 
 This week we started to build the app. We chose the 1st app idea because for the 2nd app it's hard to associate each of the dishes with a unique QR code, and there aren't many opportunities to expand on new ideas. For our app build, right now it has a listview that holds customer information (name, party size and wait time), and 3 textviews that are the titles of the list. There is an "add entry" button at the buttom of the screen that when clicked on will show a pop up window where you can enter information for a new customer and add it to the listview. Next we plan to make the list editable by tapping on list items, and set up a database that holds the entry information. 
 
